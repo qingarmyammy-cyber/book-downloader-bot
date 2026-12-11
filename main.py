@@ -9,7 +9,7 @@ import db
 
 load_dotenv()
 
-API_KEY = os.getenv("9259233671:AAExtd1TkGjGDtFrWOomgZ48MWH5MGbnhxI")
+API_KEY = os.getenv("")
 bot = telebot.TeleBot(API_KEY)
 libgen = LibgenSearch()
 
